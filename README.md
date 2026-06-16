@@ -87,6 +87,7 @@ Focused on practical, actively-maintained tools you can drop into real projects.
 - [Full Stack Python — Automation](https://www.fullstackpython.com/automation.html)
 - [Real Python — Automate the Boring Stuff archive](https://realpython.com/tutorials/automation/)
 - [Python Automation Toolkit (preview)](https://github.com/Devtoolkit26/python-automation-toolkit-lite) — 3 free standalone scripts (bulk file renamer, CSV merger, API cacher).
+- [Build a job board scraping agent](https://superhighway.walls.sh/guides/job-board-agent) — Python tutorial: search job boards, scrape full descriptions, research companies, and score fit against your profile with an LLM.
 
 ## Contributing
 
